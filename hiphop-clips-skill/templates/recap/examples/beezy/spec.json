@@ -1,0 +1,56 @@
+{
+ "tag": "TRIAL",
+ "credit": "Source: XXL / FOX 4 / WFAA",
+ "fix": {
+  "Yellow": "Yella",
+  "Beazey's": "Beezy's",
+  "Beazey": "Beezy",
+  "\"I": "I",
+  "2020.\"": "2020.",
+  "M.O.3": "MO3"
+ },
+ "replace": [
+  [
+   "trap boy",
+   "Trapboy"
+  ]
+ ],
+ "scenes": [
+  {
+   "at": null,
+   "body": "      <div class=\"kicker in\">Dallas · Murder trial</div>\n      <div class=\"big in\">Yella <span class=\"red\">Beezy</span></div>"
+  },
+  {
+   "at": "i made it up",
+   "body": "      <div class=\"kicker in\">The key witness</div>\n      <div class=\"stamp slam\" data-at=\"0.2\">“I MADE IT UP”</div>"
+  },
+  {
+   "at": "beezy is on trial",
+   "body": "      <div class=\"kicker in\">Accused of</div>\n      <div class=\"box in\"><div class=\"mid\">Paying to have MO3 killed</div><div class=\"small\">MO3 was killed in Nov 2020</div></div>"
+  },
+  {
+   "at": "on monday his childhood",
+   "body": "      <div class=\"kicker in\">Witness · Mon, Nov 2</div>\n      <div class=\"big in\">Theodore Thomas</div>\n      <div class=\"small in\" data-at=\"1.6\">aka Jose Bodega · testifying under immunity</div>"
+  },
+  {
+   "at": "back in february",
+   "body": "      <div class=\"kicker in\">Grand jury · Feb 2025</div>\n      <div class=\"box in\"><div class=\"mid\">Beezy &amp; Trapboy Freddy</div><div class=\"small\">wanted MO3 dead, he said then</div></div>"
+  },
+  {
+   "at": "now he says",
+   "body": "      <div class=\"kicker in\">Now</div>\n      <div class=\"mid in\">$40,000 payment?</div>\n      <div class=\"stamp slam\" data-at=\"1.4\">“THAT WAS A LIE”</div>"
+  },
+  {
+   "at": "his side says",
+   "body": "      <div class=\"kicker in\">His side says</div>\n      <div class=\"mid in\">He faced federal charges</div>\n      <div class=\"small in\" data-at=\"1.4\">and a possible life sentence</div>"
+  },
+  {
+   "at": "prosecutors say",
+   "body": "      <div class=\"kicker in\">Prosecutors say</div>\n      <div class=\"big in red\">Loyalty</div>\n      <div class=\"small in\">The trial continues</div>"
+  },
+  {
+   "at": "who do you believe",
+   "body": "      <div class=\"big in\">Who do you <span class=\"red\">believe?</span></div>\n      <div class=\"tag in\" data-at=\"0.5\">COMMENT BELOW 👇</div>"
+  }
+ ]
+}

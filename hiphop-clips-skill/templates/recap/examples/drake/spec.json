@@ -1,0 +1,143 @@
+{
+ "tag": "TOP 10",
+ "credit": "Sources: Sotheby's / Complex<br>XXL / The Real Deal",
+ "fix": {
+  "hasten's": "Hästens",
+  "vivitas,": "Vividus,",
+  "Hermes": "Hermès",
+  "Estate,": "estate,",
+  "NBA-sized": "NBA-size"
+ },
+ "replace": [
+  [
+   "$400,000.",
+   "$400K."
+  ],
+  [
+   "$1 million.",
+   "$1M."
+  ],
+  [
+   "$1 million",
+   "$1M"
+  ],
+  [
+   "$1 million,",
+   "$1M,"
+  ],
+  [
+   "$3 million",
+   "$3M"
+  ],
+  [
+   "$10 million.",
+   "$10M."
+  ],
+  [
+   "$75 million.",
+   "$75M."
+  ],
+  [
+   "$100 million.",
+   "$100M."
+  ],
+  [
+   "$185 million.",
+   "$185M."
+  ],
+  [
+   "cargo jet,",
+   "Cargojet,"
+  ],
+  [
+   "10.",
+   "#10"
+  ],
+  [
+   "9.",
+   "#9"
+  ],
+  [
+   "8.",
+   "#8"
+  ],
+  [
+   "7.",
+   "#7"
+  ],
+  [
+   "6.",
+   "#6"
+  ],
+  [
+   "5.",
+   "#5"
+  ],
+  [
+   "4.",
+   "#4"
+  ],
+  [
+   "3.",
+   "#3"
+  ],
+  [
+   "2.",
+   "#2"
+  ],
+  [
+   "1.",
+   "#1"
+  ]
+ ],
+ "scenes": [
+  {
+   "at": null,
+   "body": "      <div class=\"kicker in\">Top 10 · Drake</div>\n      <div class=\"big in\">Drake's 10 most ridiculous <span class=\"red\">purchases</span></div>"
+  },
+  {
+   "at": "10 a bed",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/10-bed.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>10</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Hästens bed</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">Grand Vividus</span><span class=\"mid red\" style=\"font-size:60px\">~$400K</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "9 a closet",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/09-birkin.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>9</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Birkin collection</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">for a future wife</span><span class=\"mid red\" style=\"font-size:60px\">Hermès</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "8 tupac's crown",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/08-ring.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>8</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Tupac's crown ring</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">Sotheby's 2023</span><span class=\"mid red\" style=\"font-size:60px\">$1.01M</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "7 a $1 million bet",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/07-football.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>7</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Super Bowl bet</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">Patriots — lost</span><span class=\"mid red\" style=\"font-size:60px\">$1M</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "6 the god's plan",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/06-cash.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>6</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">“God's Plan” budget</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">given away</span><span class=\"mid red\" style=\"font-size:60px\">$996,631.90</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "5 pharrell's old",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/05-chains.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>5</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Pharrell's chains</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">then “melted”</span><span class=\"mid red\" style=\"font-size:60px\">~$3M</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "4 a chain with",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/04-diamond-ring.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>4</div>\n      <div class=\"mid in\" style=\"font-size:50px;white-space:nowrap\">“Previous Engagements”</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">42 diamonds</span><span class=\"mid red\" style=\"font-size:60px\">$10M+</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "3 robbie williams'",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/03-estate.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>3</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Beverly Hills estate</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">ex-Robbie Williams</span><span class=\"mid red\" style=\"font-size:60px\">$75M</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "2 the embassy",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:340px;flex-shrink:0;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,0.18)\"><img class=\"kb\" src=\"assets/img/02-toronto-mansion.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-99px;font-family:'Archivo Black';font-size:160px;line-height:0.86;color:#e1121c;text-shadow:0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:80px;vertical-align:top;line-height:1.3\">#</span>2</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">The Embassy</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">Toronto mansion</span><span class=\"mid red\" style=\"font-size:60px\">~$100M est.</span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:rgba(255,255,255,0.18)\"></span></div>"
+  },
+  {
+   "at": "1 air drake",
+   "body": "      <div class=\"in\" style=\"position:relative;width:900px;height:370px;flex-shrink:0;border-radius:26px;overflow:hidden;border:4px solid #e1121c;box-shadow:0 0 50px rgba(225,18,28,0.55)\"><img class=\"kb\" src=\"assets/img/01-cargojet-767.jpg\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 55%;transform-origin:50% 50%\"><div style=\"position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0.15) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,0.88) 100%)\"></div><div style=\"position:absolute;left:18px;top:16px;font-family:Inter;font-weight:700;font-size:28px;letter-spacing:0.02em;color:#fff;background:rgba(0,0,0,0.6);padding:5px 12px;border-radius:6px\">Representative image</div></div>\n      <div class=\"in\" style=\"position:relative;z-index:2;margin-top:-130px;font-family:'Archivo Black';font-size:210px;line-height:0.86;color:#e1121c;text-shadow:0 0 50px rgba(225,18,28,0.9),0 6px 20px rgba(0,0,0,0.8);\"><span style=\"font-size:105px;vertical-align:top;line-height:1.3\">#</span>1</div>\n      <div class=\"mid in\" style=\"font-size:60px;white-space:nowrap\">Air Drake</div>\n      <div class=\"row in\" data-at=\"0.6\" style=\"flex-wrap:nowrap;white-space:nowrap;gap:22px\"><span class=\"small\" style=\"font-size:36px\">Boeing 767</span><span class=\"box hot\" style=\"width:auto;padding:10px 24px\"><span class=\"mid\" style=\"font-size:56px\">~$185M est.</span></span></div>\n      <div class=\"in\" style=\"display:flex;justify-content:center\"><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span><span style=\"display:inline-block;width:58px;height:12px;border-radius:6px;margin:0 6px;background:#e1121c\"></span></div>"
+  },
+  {
+   "at": "which one would you",
+   "body": "      <div class=\"big in\">Which one would you <span class=\"red\">buy?</span></div>\n      <div class=\"tag in\" data-at=\"0.5\">COMMENT BELOW 👇</div>"
+  }
+ ]
+}

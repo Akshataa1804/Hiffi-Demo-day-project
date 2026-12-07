@@ -1,0 +1,47 @@
+# Secrets & local environment
+.env
+.env.local
+*.pem
+*credentials*.json
+
+# Databases & runtime state
+*.db
+*.sqlite
+*.sqlite3
+history.jsonl
+
+# Large raw/rendered media & working directories
+raw_footage/
+production/
+exports/
+days/
+library/
+share/
+reference/samples/
+*.mp4
+*.mov
+*.MOV
+*.webm
+*.wav
+*.mp3
+!hiphop-clips-skill/assets/sfx/*.mp3
+*.HEIC
+
+# Non-app scratch, exports & presentation files
+names.txt
+found.json
+topmate_profiles.md
+topmate_profiles.csv
+topmate_results.txt
+*.pptx
+
+# Python & Node dependencies / build caches
+.venv*/
+**/__pycache__/
+*.pyc
+node_modules/
+.next/
+tsconfig.tsbuildinfo
+
+# OS files
+.DS_Store

@@ -1,0 +1,34 @@
+{
+ "tag": "BREAKING",
+ "fix": {},
+ "scenes": [
+  {
+   "at": null,
+   "body": "      <div class=\"kicker in\">Diddy · Prison update</div>\n      <div class=\"big in\">Did Diddy just get his time <span class=\"red\">cut?</span></div>"
+  },
+  {
+   "at": "moved his release date",
+   "body": "      <div class=\"kicker in\">New release date</div>\n      <div class=\"mid in old\">MAR 2, 2028<div class=\"line\" data-at=\"0.7\"></div></div>\n      <div class=\"arrow in\">↓</div>\n      <div class=\"big in red\" data-at=\"1.0\">FEB 6, 2028</div>\n      <div class=\"small in\" data-at=\"1.2\">About 3 weeks earlier · updated Mon, Nov 2</div>"
+  },
+  {
+   "at": "it came after a transfer",
+   "body": "      <div class=\"kicker in\">The transfer</div>\n      <div class=\"box in\"><div class=\"mid\">FCI Fort Dix, NJ</div><div class=\"small\">~4,000 inmates</div></div>\n      <div class=\"arrow in\">↓</div>\n      <div class=\"box hot in\" data-at=\"1.6\"><div class=\"mid\">FCI Allenwood, PA</div><div class=\"small\">Low security · ~1,000 inmates</div></div>"
+  },
+  {
+   "at": "the move followed reports",
+   "body": "      <div class=\"kicker in\">Why he moved</div>\n      <div class=\"big in\">Fight + contraband?</div>\n      <div class=\"small in\">Bureau of Prisons on the fight story:</div>\n      <div class=\"stamp slam\" data-at=\"2.0\">“FALSE”</div>"
+  },
+  {
+   "at": "he reportedly lost",
+   "body": "      <div class=\"kicker in\">Reportedly lost</div>\n      <div class=\"huge in red\"><span class=\"count\" data-to=\"41\" data-prefix=\"-\">-41</span></div>\n      <div class=\"mid in\">days of good-time credit</div>"
+  },
+  {
+   "at": "and this date has",
+   "body": "      <div class=\"kicker in\">Release date changes</div>\n      <div class=\"huge in\"><span class=\"count\" data-to=\"11\">11</span>×</div>\n      <div class=\"small in\">since his 50-month sentence · Oct 2025</div>"
+  },
+  {
+   "at": "will it change again",
+   "body": "      <div class=\"big in\">Will it change <span class=\"red\">again?</span></div>\n      <div class=\"tag in\" data-at=\"0.5\">COMMENT BELOW 👇</div>"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "tag": "COURT",
+ "credit": "Source: XXL / TMZ",
+ "fix": {
+  "Fiff": "Fif",
+  "Phif": "Fif",
+  "court,": "court..."
+ },
+ "replace": [
+  [
+   "$6 million",
+   "$6M"
+  ]
+ ],
+ "scenes": [
+  {
+   "at": null,
+   "body": "      <div class=\"kicker in\">50 Cent vs Tia Kemp</div>\n      <div class=\"big in\">Court on <span class=\"red\">Zoom</span></div>"
+  },
+  {
+   "at": "the other side didn't",
+   "body": "      <div class=\"kicker in\">The other side</div>\n      <div class=\"stamp slam\" data-at=\"0.5\">NO-SHOW</div>"
+  },
+  {
+   "at": "on tuesday fif logged",
+   "body": "      <div class=\"kicker in\">Tue, Nov 3 · Virtual hearing</div>\n      <div class=\"box in\"><div class=\"mid\">Cyberstalking case</div><div class=\"small\">vs Tia Kemp · Rick Ross's ex</div></div>"
+  },
+  {
+   "at": "he wants a permanent",
+   "body": "      <div class=\"kicker in\">He's asking for</div>\n      <div class=\"big in\">Permanent <span class=\"red\">injunction</span></div>\n      <div class=\"small in\" data-at=\"1.6\">to protect his son Sire, 14</div>"
+  },
+  {
+   "at": "kemp skipped it",
+   "body": "      <div class=\"kicker in\">Tia Kemp</div>\n      <div class=\"stamp slam\" data-at=\"0.3\">SKIPPED IT</div>\n      <div class=\"small in\" data-at=\"1.0\">then went on TikTok</div>"
+  },
+  {
+   "at": "fif told the judge",
+   "body": "      <div class=\"kicker in\">Fif to the judge</div>\n      <div class=\"mid in\">He'd have<br>dropped it</div>\n      <div class=\"small in\" data-at=\"1.8\">if she stopped posting about him and his son</div>"
+  },
+  {
+   "at": "the judge gave him",
+   "body": "      <div class=\"kicker in\">The judge gave him</div>\n      <div class=\"huge in red\">30–45</div>\n      <div class=\"mid in\">more days to decide</div>"
+  },
+  {
+   "at": "and that's on top",
+   "body": "      <div class=\"kicker in\">Also pending</div>\n      <div class=\"big in\"><span class=\"red\">$6M</span> lawsuit</div>\n      <div class=\"small in\">Filed Oct 26</div>"
+  },
+  {
+   "at": "should 50 let it go",
+   "body": "      <div class=\"big in\">Should 50 let it <span class=\"red\">go?</span></div>\n      <div class=\"tag in\" data-at=\"0.5\">COMMENT BELOW 👇</div>"
+  }
+ ]
+}

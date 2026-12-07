@@ -1,0 +1,187 @@
+# Hiffi settings and preferences — the one file the agent reads before any work.
+# The live copy is <workspace>/settings.toml; this is the template setup.sh copies there.
+# Edit values freely. Add new feedback to [preferences].notes instead of telling the agent each time.
+
+[page]
+name = "Hiffi"
+instagram = "@official_hiffi"          # main platform, about 102K followers
+youtube = "@official_hiffi"            # mirrors the Instagram clips as Shorts; deep dives go here
+other_platforms = []                   # two more platforms, usernames not known yet
+posts_per_day = 10
+review_ignore_newest_posts = 40        # when reviewing past posts, skip the newest 40
+
+[workspace]
+# Every folder below is relative to the workspace root (the folder holding this file).
+days = "days"                          # one folder per day: days/YYYY-MM-DD/
+brand = "brand"                        # logo and brand assets
+reference = "reference"                # reference edits from the client
+share = "share"                        # things to hand to the team (skill zip, guide)
+library = "library"                    # reusable media for any post: images/, videos/, sfx/, music/
+history = "history.jsonl"              # every post ever made; never edit by hand
+# Inside each day folder:
+research = "1-research"                # report.md, videos.csv, picks.md, transcripts/
+final = "2-final"                      # finished videos + posts.md: the only folder to upload from
+projects = "3-projects"                # one folder per post: editable project, voice, images, credits;
+                                       # media you supply for that post goes in its inputs/ (images, videos, sfx, music)
+work = "4-work"                        # scratch: downloads, test takes, old versions; safe to delete
+
+[daily_mix]
+clips = 8                              # 30–40 s podcast/interview moments
+recaps = 2                             # narrated hot-topic recaps
+countdowns = 0                         # top-10 style lists, on request
+deep_dives = 0                         # 16:9 YouTube deep dives, on request
+
+[approval]
+mode = "ask"                           # "ask": show picks.md and wait; "auto": render without approval (server runs)
+
+[brand]
+logo = "brand/hiffi-logo.png"          # stand-in cut from the 150 px avatar; replace with the original file
+red = "#E1121C"
+ink = "#FFFFFF"
+ground = "#0A0A0A"
+caption_highlight = "#FFE14D"          # the word being spoken, in clip captions
+caption_font = "/System/Library/Fonts/Supplemental/Impact.ttf"
+header_font = "/System/Library/Fonts/Supplemental/Arial Black.ttf"
+
+[clips]
+min_seconds = 25
+max_seconds = 45
+target_seconds = [30, 40]
+boundary_before = 4.0                  # seconds the cut may move earlier to start on a sentence
+boundary_after = 8.0                   # seconds the cut may run past --end to finish the sentence
+sentence_pause = 0.7                   # a silence this long counts as a sentence break
+hook_max_words = 8                     # all caps in the header bar
+credit = "Source: {channel}"           # no emoji: the fonts have no emoji glyphs
+layout = "auto"                        # auto | track | fill
+captions = true                        # turn off per clip when the source has burned-in captions
+skip = ["sponsor reads", "ads", "like and subscribe", "mostly music", "music videos", "concert footage"]
+
+[clip_frame]
+# Podcast clip frame (1080×1920). Positions measured from reference/clip-frame-single.png and clip-frame-split.png
+# (the team's templates, 2026-11-05); dark look from the original clips.
+background = "#000000"
+text = "#FFFFFF"
+title_font = "/System/Library/Fonts/Supplemental/Arial Black.ttf"
+title_size = 60                            # shrinks to fit two lines
+title_upper = true
+caption_font = "/System/Library/Fonts/Supplemental/Impact.ttf"
+caption_size = 92
+caption_upper = true
+caption_active = "#FFE14D"                 # the word being spoken
+caption_stroke = "#000000"                 # outline so captions read over video
+credit = false                             # no on-screen source line (team decision 2026-11-05); credit goes in the caption
+logo_file = "brand/hiffi-logo.png"         # workspace-relative
+logo = [872, 1660, 110, 152]               # x, y, max width, max height
+single = { title_bottom = 392, video = [435, 1375], caption_center = 1416 }
+split = { title_bottom = 282, top = [318, 963], bottom = [998, 1659], caption_center = 1000 }
+
+[voice]
+engine = "chatterbox-turbo"            # the only engine to use
+elevenlabs = false                     # never use ElevenLabs unless the user asks again
+cloned_voices = false                  # stock voice only
+takes_per_chunk = 5                    # keep the take whisper hears best
+
+[recaps]
+words = 100
+seconds = [30, 40]
+countdown_seconds = [60, 70]
+structure = "hook question first, comment question last"
+
+[deep_dives]
+size = [1920, 1080]
+minutes = [2.5, 4]
+style_reference = "reference/Hiffi_Lil Durk_case_Render_1.mp4"
+seconds_per_shot = [2, 3]
+music = "original bed generated by bed.py"
+sfx_max = 18                           # sound effects in the whole video
+sfx_same_sample_max = 3
+sfx_below_voice_db = 10
+
+[images]
+sources = ["Wikimedia Commons", "Openverse (commercial)", "Pexels", "Unsplash", "Pixabay"]
+never = ["press or news photos", "Instagram", "Getty", "auction-house photos", "video screenshots", "mugshots", "league or team logos"]
+label_stand_ins = "Representative image"
+credits_file = "image-credits.md"      # in the post's project folder
+credit_in_post = "all"                 # recaps list every image (title, author, source, license) in posts.md
+
+[audio]
+loudness_lufs = -14
+true_peak_db = -1.5
+
+[facts]
+rules = [
+  "Only facts from dated articles that were actually opened, never search snippets alone.",
+  "Say 'reportedly' for single-source claims and 'accused' / 'prosecutors allege' before any verdict.",
+  "Check time-sensitive posts (hearings, deadlines, trials) are still true before posting.",
+  "Skip rumor-only stories (infidelity, unconfirmed arrests).",
+]
+
+[history]
+recent_days = 14                       # same artist + same format inside this window is flagged
+similar_title = 0.5                    # word overlap that counts as a similar title
+
+[delivery]
+destination = "local"                  # later: "s3"
+s3_bucket = ""
+s3_prefix = "hiffi/"
+
+[research]
+lookback_days = 3
+top_n = 25
+news_feeds = [
+  "https://www.xxlmag.com/feed/",
+  "https://www.vibe.com/feed/",
+  "https://news.google.com/rss/search?q=rapper+when:2d&hl=en-US&gl=US&ceid=US:en",
+  "https://news.google.com/rss/search?q=hip+hop+beef+OR+diss+OR+lawsuit+OR+arrested+when:2d&hl=en-US&gl=US&ceid=US:en",
+]
+artists = [
+  "Drake", "Kendrick Lamar", "Kanye", "Ye", "Travis Scott", "J. Cole", "Future", "Metro Boomin",
+  "Lil Wayne", "Nicki Minaj", "Cardi B", "Megan Thee Stallion", "Diddy", "Jay-Z", "50 Cent",
+  "Rick Ross", "Lil Baby", "Gunna", "Young Thug", "21 Savage", "Playboi Carti", "Tyler, the Creator",
+  "A$AP Rocky", "Lil Uzi Vert", "DaBaby", "Kodak Black", "NBA YoungBoy", "YoungBoy", "Lil Durk",
+  "Glorilla", "Latto", "Ice Spice", "Sexyy Red", "Doja Cat", "Snoop Dogg", "Eminem", "Lil Yachty",
+  "Offset", "Quavo", "Meek Mill", "Tory Lanez", "Chris Brown", "Boosie", "Plies", "Gucci Mane",
+  "Jeezy", "T.I.", "Fat Joe", "Ja Rule", "Cam'ron", "Ma$e", "Joe Budden", "Akademiks",
+  "Charleston White", "Druski", "Kai Cenat", "Lil Kim", "Saweetie", "Coi Leray", "Moneybagg Yo",
+  "Pusha T", "Lil Nas X", "Don Toliver", "Central Cee", "Ken Carson", "Yeat", "Rod Wave",
+  "Kevin Gates", "Wale", "Fivio Foreign", "Benny the Butcher", "Westside Gunn", "Big Sean",
+  "Chief Keef", "Lil Tjay", "Polo G", "Ski Mask", "Blueface", "Chrisean", "Soulja Boy", "Birdman",
+  "Yella Beezy", "BigXthaPlug",
+]
+hot_words = [
+  "beef", "diss", "responds", "reacts", "fires back", "exposed", "addresses", "speaks on",
+  "arrested", "lawsuit", "sued", "sentenced", "jail", "prison", "trial", "verdict", "charged",
+  "breaks silence", "apologizes", "calls out", "slams", "goes off", "shots", "leaked", "drama",
+  "fight", "feud", "truth", "secret", "reveals", "admits", "confronts", "regret", "beefing",
+  "album", "first week", "billboard", "grammy", "tour", "signed", "deal", "label", "fired",
+]
+
+# Verify a channel ID at https://www.youtube.com/feeds/videos.xml?channel_id=<id> before adding it.
+[research.channels]
+"Drink Champs" = "UCUseCJIxUbK_WIn0sUvBZVg"
+"The Breakfast Club" = "UChi08h4577eFsNXGd3sxYhw"
+"HOT 97" = "UC5RwNJQSINkzIazWaM-lM3Q"
+"Club Shay Shay" = "UCQoxJOkwaCgyzQtiuAIDcuw"
+"No Jumper" = "UCNNTZgxNQuBrhbO0VrG8woA"
+"Bootleg Kev" = "UCBgOGeH-NL4o2WGutwverqQ"
+"Caresha Please" = "UCE-GWcLQzA2Tn-aOzPfZiTw"
+"Million Dollaz Worth of Game" = "UCPXDl7FNZ3no_7OrvY_tlBg"
+"VladTV" = "UCg7lal8IC-xPyKfgH4rdUcA"
+"Joe Budden TV" = "UC23_r1bpkTWaBltbXsQxysA"
+"XXL" = "UCbg_UMjlHJg_19SZckaKajg"
+"HotNewHipHop" = "UCKaDN209nOLUabc-ftR_lng"
+"Complex News" = "UCpFHkjOa7ia6bH5_6cDsDXg"
+
+[preferences]
+# Feedback from the team, newest last. The agent follows every line and appends new feedback here.
+notes = [
+  "2026-11-04: Voice must sound natural. Use Chatterbox Turbo only; do not use ElevenLabs.",
+  "2026-11-04: Top-10 countdowns show a picture of each item.",
+  "2026-11-04: Deep dives follow the paper-collage style of the Lil Durk reference edit.",
+  "2026-11-04: Sound effects must be sparse and varied: no whoosh on every cut, never the same sound back to back.",
+  "2026-11-04: Never make the same content twice; check history.jsonl before picking.",
+  "2026-11-05: Keep every day in the standard folder layout so everything stays organized.",
+  "2026-11-05: Podcast clips use the template positions (title above, single or stacked split video, captions below or across the split, logo bottom-right) with the original dark look: black background, white uppercase title, Impact captions with the spoken word in yellow ([clip_frame]).",
+  "2026-11-05: No on-screen source line on podcast clips; credit the source in the post caption instead.",
+  "2026-11-05: Recaps credit every image used in posts.md under the post, not only CC BY ones.",
+]

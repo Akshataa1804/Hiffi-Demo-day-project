@@ -1,0 +1,38 @@
+{
+ "tag": "UPDATE",
+ "fix": {
+  "MTC": "MDC",
+  "trials": "trial",
+  "Jay": "J."
+ },
+ "scenes": [
+  {
+   "at": null,
+   "body": "      <div class=\"kicker in\">Lil Durk · Jail update</div>\n      <div class=\"big in\">Why is Lil Durk in <span class=\"red\">solitary?</span></div>"
+  },
+  {
+   "at": "according to tmz",
+   "body": "      <div class=\"kicker in\">Per TMZ</div>\n      <div class=\"big in\">Special Housing Unit</div>\n      <div class=\"row in\"><span class=\"tag\">MDC LOS ANGELES</span><span class=\"tag\">OCT 30</span></div>"
+  },
+  {
+   "at": "he reportedly questioned",
+   "body": "      <div class=\"kicker in\">Reportedly</div>\n      <div class=\"box in\"><div class=\"mid\">Constant cell searches</div><div class=\"small\">No contraband found</div></div>\n      <div class=\"stamp slam\" data-at=\"3.6\">“TALKING BACK”</div>"
+  },
+  {
+   "at": "remember durk was acquitted",
+   "body": "      <div class=\"box in\"><div class=\"kicker\">Acquitted · September</div><div class=\"mid\">Murder-for-hire</div></div>\n      <div class=\"box hot in\" data-at=\"2.6\"><div class=\"kicker\">Still facing</div><div class=\"mid\">VICAR racketeering (OTF)</div><div class=\"small\">Trial set for Aug 2027</div></div>"
+  },
+  {
+   "at": "jay-z and",
+   "body": "      <div class=\"kicker in\">Letters backing his bond</div>\n      <div class=\"big in\">Jay-Z</div>\n      <div class=\"big in red\">J. Cole</div>\n      <div class=\"small in\">and others</div>"
+  },
+  {
+   "at": "the hearing is set",
+   "body": "      <div class=\"kicker in\">Bond hearing</div>\n      <div class=\"huge in\">NOV 4</div>"
+  },
+  {
+   "at": "so does lil durk",
+   "body": "      <div class=\"big in\">Does Durk walk <span class=\"red\">out?</span></div>\n      <div class=\"tag in\" data-at=\"0.5\">COMMENT BELOW 👇</div>"
+  }
+ ]
+}

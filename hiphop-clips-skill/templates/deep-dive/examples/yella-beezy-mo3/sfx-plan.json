@@ -1,0 +1,158 @@
+{
+ "cues": [
+  [
+   "s02",
+   "GRAND JURY TESTIMONY",
+   0.35,
+   "paper-slide",
+   0,
+   -2,
+   "Cold open: the grand jury document slides in"
+  ],
+  [
+   "s06",
+   "$40,000",
+   0.25,
+   "bills",
+   0,
+   0,
+   "First $40,000 reveal"
+  ],
+  [
+   "s08",
+   "WE GO BACK",
+   0.05,
+   "typewriter",
+   -1,
+   -3,
+   "Key headline types on: section turn to 2018"
+  ],
+  [
+   "s11",
+   "NOV · 2020",
+   0.45,
+   "page-flip",
+   0,
+   0,
+   "Section turn: calendar page lands on Nov 11, 2020"
+  ],
+  [
+   "s15",
+   "KEWON WHITE",
+   0.25,
+   "shutter",
+   0,
+   -2,
+   "Alleged gunman's polaroid pinned up"
+  ],
+  [
+   "s17",
+   "MAR · 2025",
+   0.45,
+   "page-flip",
+   1.5,
+   -2,
+   "Section turn: March 2025 arrest"
+  ],
+  [
+   "s19",
+   "CAPITAL MURDER",
+   0.2,
+   "low-hit-a",
+   0,
+   0,
+   "Big reveal 1: CAPITAL MURDER stamp"
+  ],
+  [
+   "s20",
+   "ALLEGED",
+   0.2,
+   "typewriter",
+   -7,
+   -1,
+   "ALLEGED stamp, a heavier key thunk"
+  ],
+  [
+   "s21",
+   "2018 · BEEZY SHOT",
+   0.2,
+   "shutter",
+   -1.5,
+   -3,
+   "Revenge-theory polaroids go up"
+  ],
+  [
+   "s25",
+   "SEP · 2026",
+   0.45,
+   "page-flip",
+   -1,
+   -1,
+   "Section turn: Sept 2026, first trial"
+  ],
+  [
+   "s26",
+   "GUILTY",
+   0.2,
+   "low-hit-b",
+   0,
+   0,
+   "Big reveal 2: GUILTY verdict for White"
+  ],
+  [
+   "s27",
+   "bars",
+   0.35,
+   "clank",
+   0,
+   -1,
+   "Jail bars slam down: life without parole"
+  ],
+  [
+   "s35",
+   "$40,000",
+   0.25,
+   "bills",
+   -1.5,
+   -2,
+   "Second $40,000: the cash withdrawal"
+  ],
+  [
+   "s40",
+   "THE TWIST",
+   0.1,
+   "paper-rustle",
+   0,
+   -1,
+   "Section turn: 'Then came the twist'"
+  ],
+  [
+   "s45",
+   "wipe",
+   0.1,
+   "pencil",
+   0,
+   -2,
+   "Red strike-through across the testimony"
+  ],
+  [
+   "s45",
+   "I MADE IT UP",
+   0.2,
+   "low-hit-c",
+   0,
+   0,
+   "Big reveal 3: 'I made it up' stamp"
+  ],
+  [
+   "end",
+   "HIFFI",
+   0.3,
+   "paper-slide",
+   1.5,
+   -3,
+   "End card slides in"
+  ]
+ ],
+ "protected": "^(yella|beezy|beezys|yellabeezy|beazey|beazeys|mo3|moe|mo|three|kewon|kewan|white|whites|markies|marques|conway|theodore|thomas|jose|bodega|trapboy|freddy|fbi|houston|dallas|lewisville|sam|rayburn|i|made|it|up|\\$?[\\d,]+.*|\\d+(st|nd|rd|th)?|eleventh|twenty|eighteen|forty|thousand|nine|three|two|hours|weeks|dollars?)$"
+}
